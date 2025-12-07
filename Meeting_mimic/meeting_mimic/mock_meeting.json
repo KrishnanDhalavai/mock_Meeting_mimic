@@ -1,0 +1,45 @@
+{
+  "workload": {
+    "title": "Sprint Planning Meeting",
+    "date": "2025-12-06",
+    "duration_minutes": 45,
+    "participants": [
+      { "id": "u1", "name": "Krishna", "role": "developer", "is_host": false },
+      { "id": "u2", "name": "Alex", "role": "product manager", "is_host": true },
+      { "id": "u3", "name": "Maya", "role": "designer", "is_host": false }
+    ]
+  },
+
+  "conversation": [
+    {
+      "speaker_id": "u2",
+      "speaker_name": "Alex",
+      "text": "Alright team, let's begin the sprint planning meeting.",
+      "delay_ms": 1000
+    },
+    {
+      "speaker_id": "u1",
+      "speaker_name": "Krishna",
+      "text": "We need to finalise the login feature updates today.",
+      "delay_ms": 2000
+    },
+    {
+      "speaker_id": "u3",
+      "speaker_name": "Maya",
+      "text": "Just checking if everyone can access Figma correctly for the UI changes.",
+      "delay_ms": 2000
+    },
+    {
+      "speaker_id": "u1",
+      "speaker_name": "Krishna",
+      "text": "agent can you give me a short summary of what Alex said earlier.",
+      "delay_ms": 3000
+    },
+    {
+      "speaker_id": "u2",
+      "speaker_name": "Alex",
+      "text": "We must also estimate the new dashboard analytics task.",
+      "delay_ms": 2000
+    }
+  ]
+}
